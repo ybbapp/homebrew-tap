@@ -2,7 +2,7 @@ class Geminidock < Formula
   desc "Dispatch tasks to Gemini for macOS via CLI and MCP"
   homepage "https://github.com/ybbapp/geminidock"
   url "https://github.com/ybbapp/geminidock/archive/e0f7c71e9387062ebeb22c651f088eb21c1ef572.tar.gz"
-  version "1.4.0"
+  version "1.4.5"
   sha256 "832ed01f5fbe3da113129f1b99fa834e3f0dde5f2c5980b78115d968ca4a0a07"
   license "MIT"
 
